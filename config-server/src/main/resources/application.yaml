@@ -1,0 +1,16 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/Natikdk/enterprise-config-repo.git
+          default-label: main
+          clone-on-start: true
+          username: Natikdk
+          password: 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
