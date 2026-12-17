@@ -13,4 +13,4 @@ spring:
           default-label: main
           clone-on-start: true
           username: Natikdk
-          password: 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
+          password: ${GITHUB_TOKEN}
